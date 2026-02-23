@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Register</title>
+
+  <!-- Спочатку reset/normalize, потім твої стилі -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="modal">
+    <button class="modal__close" aria-label="Close">×</button>
+
+    <div class="tabs">
+      <a class="tabs__link" href="#">Login</a>
+      <span class="tabs__sep">|</span>
+      <a class="tabs__link tabs__link--active" href="#">Register</a>
+    </div>
+
+    <p class="subtitle">Enter your email and password to register.</p>
+
+    <form class="form">
+      <input class="input" type="text" placeholder="Username">
+      <input class="input" type="email" placeholder="Enter your email address">
+
+      <div class="input-wrap">
+        <input class="input input--with-icon" type="password" placeholder="Password">
+        <span class="input-wrap__icon" title="Show/Hide">👁</span>
+      </div>
+
+      <input class="input" type="password" placeholder="Confirm Password">
+
+      <button class="btn btn--primary" type="submit">Register</button>
+    </form>
+
+    <div class="divider">
+      <span class="divider__line"></span>
+      <span class="divider__text">Or register with</span>
+      <span class="divider__line"></span>
+    </div>
+
+    <div class="social">
+      <button class="btn btn--social" type="button">
+        <img class="social__icon" src="images/google.svg" alt="">
+        Continue with Google
+      </button>
+
+      <button class="btn btn--social" type="button">
+        <img class="social__icon" src="images/facebook.svg" alt="">
+        Continue with Facebook
+      </button>
+    </div>
+  </div>
+</body>
+</html>
