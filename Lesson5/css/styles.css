@@ -1,0 +1,175 @@
+:root{
+  --green: #6aa561;
+  --green-dark: #5a9551;
+  --text: #2c2c2c;
+  --muted: #8d8d8d;
+  --border: #e9e9e9;
+  --shadow: 0 10px 30px rgba(0,0,0,.06);
+  --radius: 14px;
+}
+
+body{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: var(--text);
+}
+
+.modal{
+  width: 520px;
+  max-width: calc(100% - 32px);
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 36px 40px 32px;
+  position: relative;
+}
+.modal__close{
+  position: absolute;
+  right: 22px;
+  top: 18px;
+  border: none;
+  background: transparent;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--green);
+}
+
+.tabs{
+  text-align: center;
+  font-size: 34px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.tabs__link{
+  text-decoration: none;
+  color: var(--text);
+}
+
+.tabs__link--active{
+  color: var(--green);
+}
+
+.tabs__sep{
+  color: #c9c9c9;
+  padding: 0 10px;
+}
+.subtitle{
+  text-align: center;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.form{
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input{
+  width: 100%;
+  height: 56px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0 18px;
+  font-size: 18px;
+  outline: none;
+  color: var(--text);
+}
+.input::placeholder{
+  color: #b9b9b9;
+}
+
+.input:focus{
+  border-color: #cfe2cc;
+  box-shadow: 0 0 0 4px rgba(106,165,97,.12);
+}
+
+.input-wrap{
+  position: relative;
+}
+
+.input--with-icon{
+  padding-right: 52px;
+}
+
+.input-wrap__icon{
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b9b9b9;
+  font-size: 20px;
+  user-select: none;
+}
+
+.btn{
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  height: 64px;
+  font-size: 22px;
+  font-weight: 600;
+}
+.btn--primary{
+  margin-top: 8px;
+  background: var(--green);
+  color: #fff;
+}
+
+.btn--primary:hover{
+  background: var(--green-dark);
+}
+
+.divider{
+  margin: 28px 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--muted);
+  justify-content: center;
+}
+
+.divider__line{
+  height: 1px;
+  background: var(--border);
+  flex: 1;
+}
+
+.divider__text{
+  white-space: nowrap;
+  font-size: 16px;
+}
+.social{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.btn--social{
+  background: #fff;
+  border: 1px solid var(--border);
+  color: #6a6a6a;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 60px;
+}
+
+.btn--social:hover{
+  border-color: #d8d8d8;
+}
+
+.social__icon{
+  width: 22px;
+  height: 22px;
+}
