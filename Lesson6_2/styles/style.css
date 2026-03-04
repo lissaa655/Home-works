@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #2c2c2c; }
+a { text-decoration: none; }
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* HEADER */
+.header {
+  padding: 15px 0;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 0; /* прибирає пробіли між inline-block */
+}
+
+.header__logo,
+.header__nav,
+.header__actions {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 16px;
+}
+
+.header__logo { width: 20%; }
+.header__nav { width: 60%; text-align: center; }
+.header__actions { width: 20%; text-align: right; }
+
+.logo-img { height: 28px; }
+
+/* NAV */
+.nav-link {
+  display: inline-block;
+  margin: 0 18px;
+  padding: 6px 0;
+  color: #3d3d3d;
+}
+
+.nav-link--active {
+  border-bottom: 2px solid #46A358;
+  font-weight: 600;
+}
+
+/* Login button image */
+.login-img-link { display: inline-block; }
+.login-img { height: 36px; width: auto; }
+
+/* HERO */
+.hero {
+  margin-top: 20px;
+  background: #f6f6f6;
+  padding: 40px;
+  font-size: 0;
+}
+
+.hero__text,
+.hero__image {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 16px;
+}
+
+.hero__text { width: 55%; }
+.hero__image { width: 45%; text-align: right; }
+
+.hero__small-title {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero__title {
+  margin: 0 0 15px;
+  font-size: 46px;
+  line-height: 1.1;
+}
+
+.hero__title span { color: #46A358; }
+
+.hero__desc {
+  margin: 0 0 20px;
+  max-width: 520px;
+  color: #727272;
+  line-height: 1.5;
+}
+
+/* Shop Now button image */
+.shop-img-link { display: inline-block; }
+.shop-img { height: 40px; width: auto; }
+
+/* Plant image */
+.hero-img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
