@@ -1,0 +1,168 @@
+/* ===== LOCAL FONTS ===== */
+@font-face{
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face{
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face{
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #3d3d3d;
+}
+
+a{ text-decoration: none; color: inherit; }
+
+.container{
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== CATALOG LAYOUT (inline-block) ===== */
+.catalog{
+  margin-top: 30px;
+  font-size: 0; /* remove gaps between inline-block elements */
+}
+
+.catalog__sidebar,
+.catalog__content{
+  display: inline-block;
+  vertical-align: top;
+  font-size: 16px; /* restore font */
+}
+
+.catalog__sidebar{ width: 25%; }
+.catalog__content{ width: 75%; padding-left: 30px; }
+
+/* ===== LEFT: CATEGORIES ===== */
+.categories{
+  background: #fbfbfb;
+  padding: 18px;
+}
+
+.categories__title{
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.categories__list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categories__link{
+  display: block;
+  padding: 8px 0;
+}
+
+.categories__link--active{
+  color: #46A358;
+  font-weight: 600;
+}
+
+.sale{ margin-top: 20px; }
+.sale img{ width: 100%; display: block; }
+
+/* ===== TOP LINE ===== */
+.catalog__top{
+  font-size: 0;
+  margin-bottom: 20px;
+}
+
+.tabs, .sort{
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 16px;
+}
+
+.tabs{ width: 65%; }
+.sort{ width: 35%; text-align: right; }
+
+.tabs__link{
+  display: inline-block;
+  margin-right: 22px;
+  padding-bottom: 6px;
+}
+
+.tabs__link--active{
+  color: #46A358;
+  border-bottom: 2px solid #46A358;
+  font-weight: 600;
+}
+
+.sort__select{ padding: 4px 8px; }
+
+/* ===== GRID: CARDS (inline-block) ===== */
+.grid{ font-size: 0; }
+
+.card{
+  display: inline-block;
+  vertical-align: top;
+  width: 31%;
+  margin-right: 3.5%;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.card:nth-child(3n){ margin-right: 0; }
+
+.card__img{
+  background: #fbfbfb;
+  padding: 20px;
+}
+
+.card__img img{
+  width: 100%;
+  display: block;
+}
+
+.card__name{
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.card__price{
+  margin-top: 6px;
+  color: #46A358;
+  font-weight: 700;
+}
+
+/* ===== PAGINATION ===== */
+.pagination{
+  text-align: right;
+  margin-top: 10px;
+}
+
+.page{
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  border: 1px solid #eaeaea;
+  margin-left: 6px;
+  border-radius: 4px;
+}
+
+.page--active{
+  background: #46A358;
+  color: #fff;
+  border-color: #46A358;
+}
