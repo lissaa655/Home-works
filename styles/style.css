@@ -1,0 +1,286 @@
+/* ===== СКИДАННЯ БАЗОВИХ СТИЛІВ ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #3d3d3d;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===== ЗАГАЛЬНИЙ КОНТЕЙНЕР ===== */
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== HEADER ===== */
+.header {
+  padding-top: 25px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 18px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #46a358;
+}
+
+/* ===== MENU ===== */
+.nav {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.menu-item {
+  position: relative;
+}
+
+/* Це важливо:
+   position: relative у menu-item потрібен,
+   щоб submenu позиціонувалось відносно цього пункту меню */
+.menu-item > a {
+  display: block;
+  padding: 10px 0 25px;
+  font-size: 18px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.menu-item > a:hover {
+  color: #46a358;
+}
+
+.active-link {
+  font-weight: 700;
+  border-bottom: 3px solid #46a358;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn {
+  display: inline-block;
+  padding: 11px 26px;
+  border-radius: 6px;
+  background-color: #46a358;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #3a8f4a;
+}
+
+/* ===== SUBMENU 1 РІВЕНЬ ===== */
+.has-submenu {
+  position: relative;
+}
+
+.level-1 {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 190px;
+  background-color: #edf6ee;
+  display: none;
+  z-index: 100;
+}
+
+/* Показ 1 рівня при наведенні */
+.has-submenu:hover > .level-1 {
+  display: block;
+}
+
+.submenu-item {
+  position: relative;
+}
+
+.submenu-item > a {
+  display: block;
+  padding: 12px 14px;
+  font-size: 18px;
+  line-height: 1.2;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.submenu-item > a:hover {
+  background-color: #46a358;
+  color: #ffffff;
+}
+
+/* ===== SUBMENU 2 РІВЕНЬ ===== */
+.has-second-submenu {
+  position: relative;
+}
+
+.level-2 {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  min-width: 210px;
+  background-color: #edf6ee;
+  display: none;
+  z-index: 200;
+}
+
+/* Показ 2 рівня при наведенні */
+.has-second-submenu:hover > .level-2 {
+  display: block;
+}
+
+.level-2 a {
+  display: block;
+  padding: 12px 18px;
+  font-size: 18px;
+  line-height: 1.2;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.level-2 a:hover {
+  background-color: #46a358;
+  color: #ffffff;
+}
+
+/* Стрілка праворуч у Priming */
+.has-second-submenu > a {
+  position: relative;
+  padding-right: 35px;
+}
+
+.has-second-submenu > a::after {
+  content: ">";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding-top: 12px;
+}
+
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 450px;
+  background-color: #f5f5f5;
+  padding: 40px 40px 0 40px;
+}
+
+/* ===== ЛІВА ЧАСТИНА ===== */
+.hero-content {
+  width: 560px;
+  padding-top: 28px;
+}
+
+.hero-label {
+  margin-bottom: 18px;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+
+.hero-title {
+  margin-bottom: 24px;
+  font-size: 68px;
+  line-height: 1;
+  font-weight: 900;
+  color: #3d3d3d;
+}
+
+.hero-title span {
+  color: #46a358;
+}
+
+.hero-text {
+  margin-bottom: 44px;
+  width: 560px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #727272;
+}
+
+.shop-btn {
+  display: inline-block;
+  padding: 16px 28px;
+  border-radius: 6px;
+  background-color: #46a358;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #3a8f4a;
+}
+
+/* ===== ПРАВА ЧАСТИНА З КАРТИНКАМИ ===== */
+.hero-image-box {
+  position: relative;
+  width: 507px;
+  height: 450px;
+}
+
+/* Головна велика рослина */
+.hero-image-big {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 507px;
+  height: 450px;
+  object-fit: contain;
+}
+
+/* Маленька рослина поверх основного зображення */
+.hero-image-small {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  width: 135px;
+  height: auto;
+  object-fit: contain;
+}
