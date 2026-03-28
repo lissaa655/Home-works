@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenShop</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <a href="./index.html" class="logo">
+  <img src="./images/Logo.svg" alt="GreenShop logo" class="logo-img">
+</a>
+      <nav class="nav">
+        <ul class="menu">
+          <li class="menu-item">
+            <a href="#">Home</a>
+          </li>
+
+          <li class="menu-item">
+            <a href="#">Shop</a>
+          </li>
+
+          <li class="menu-item has-submenu">
+            <a href="#" class="active-link">Plant Care</a>
+
+            <!-- 1 рівень -->
+            <ul class="submenu level-1">
+              <li class="submenu-item">
+                <a href="#">Drainage</a>
+              </li>
+              <li class="submenu-item">
+                <a href="#">Fungicides</a>
+              </li>
+              <li class="submenu-item">
+                <a href="#">Fertilizer</a>
+              </li>
+
+              <li class="submenu-item has-second-submenu">
+                <a href="#">Priming</a>
+
+                <!-- 2 рівень -->
+                <ul class="submenu level-2">
+                  <li><a href="#">Universal</a></li>
+                  <li><a href="#">For Ficus</a></li>
+                  <li><a href="#">For Cacti</a></li>
+                  <li><a href="#">For Citrus</a></li>
+                  <li><a href="#">For those in bloom</a></li>
+                  <li><a href="#">For Orchids</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <a href="#">Blogs</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="./registration.html" class="login-btn">Login</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-label">WELCOME TO GREENSHOP</p>
+          <h1 class="hero-title">
+            LET’S MAKE A <br />
+            BETTER <span>PLANET</span>
+          </h1>
+          <p class="hero-text">
+            We are an online plant shop offering a wide range of cheap and trendy plants.
+            Use our plants to create an unique Urban Jungle. Order your favorite plants!
+          </p>
+          <a href="#" class="shop-btn">SHOP NOW</a>
+        </div>
+
+        <div class="hero-image-box">
+          <img class="hero-image-big" src="./images/Plant.png" alt="Велика рослина" />
+          <img class="hero-image-small" src="./images/Plant.png" alt="Маленька рослина" />
+        </div>
+      </div>
+    </section>
+  </main>
+<div class="container">
+
+    <!-- ===== CATALOG SECTION (Lesson7) ===== -->
+    <section class="catalog">
+
+      <!-- LEFT SIDEBAR -->
+      <aside class="catalog__sidebar">
+        <div class="categories">
+          <h3 class="categories__title">Categories</h3>
+
+          <ul class="categories__list">
+            <li><a class="categories__link categories__link--active" href="#">House Plants</a></li>
+            <li><a class="categories__link" href="#">Potter Plants</a></li>
+            <li><a class="categories__link" href="#">Seeds</a></li>
+            <li><a class="categories__link" href="#">Small Plants</a></li>
+            <li><a class="categories__link" href="#">Big Plants</a></li>
+            <li><a class="categories__link" href="#">Succulents</a></li>
+            <li><a class="categories__link" href="#">Terrariums</a></li>
+            <li><a class="categories__link" href="#">Gardening</a></li>
+            <li><a class="categories__link" href="#">Accessories</a></li>
+          </ul>
+        </div>
+
+        <div class="sale">
+          <img src="images/super-sale.png" alt="Super Sale">
+        </div>
+      </aside>
+
+      <!-- RIGHT CONTENT -->
+      <div class="catalog__content">
+
+        <div class="catalog__top">
+          <div class="tabs">
+            <a class="tabs__link tabs__link--active" href="#">All Plants</a>
+            <a class="tabs__link" href="#">New Arrivals</a>
+            <a class="tabs__link" href="#">Sale</a>
+          </div>
+
+          <div class="sort">
+            <span class="sort__label">Sort by:</span>
+            <select class="sort__select">
+              <option>Default sorting</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="card__img"><img src="images/p1.png" alt="Barberton Daisy"></div>
+            <div class="card__name">Barberton Daisy</div>
+            <div class="card__price">$119.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p2.png" alt="Angel Wing Begonia"></div>
+            <div class="card__name">Angel Wing Begonia</div>
+            <div class="card__price">$169.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p3.png" alt="African Violet"></div>
+            <div class="card__name">African Violet</div>
+            <div class="card__price">$199.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p4.png" alt="Beach Spider Lily"></div>
+            <div class="card__name">Beach Spider Lily</div>
+            <div class="card__price">$129.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p5.png" alt="Blushing Bromeliad"></div>
+            <div class="card__name">Blushing Bromeliad</div>
+            <div class="card__price">$139.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p6.png" alt="Aluminum Plant"></div>
+            <div class="card__name">Aluminum Plant</div>
+            <div class="card__price">$179.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p7.png" alt="Bird's Nest Fern"></div>
+            <div class="card__name">Bird's Nest Fern</div>
+            <div class="card__price">$99.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p8.png" alt="Broadleaf Lady Palm"></div>
+            <div class="card__name">Broadleaf Lady Palm</div>
+            <div class="card__price">$59.00</div>
+          </div>
+
+          <div class="card">
+            <div class="card__img"><img src="images/p9.png" alt="Chinese Evergreen"></div>
+            <div class="card__name">Chinese Evergreen</div>
+            <div class="card__price">$39.00</div>
+          </div>
+        </div>
+
+        <div class="pagination">
+          <a class="page page--active" href="#">1</a>
+          <a class="page" href="#">2</a>
+          <a class="page" href="#">3</a>
+          <a class="page" href="#">4</a>
+          <a class="page" href="#">&gt;</a>
+        </div>
+
+      </div>
+    </section>
+    <!-- ===== /CATALOG SECTION ===== -->
+
+  </div>
+<section class="promo container">
+
+<div class="promo-card">
+
+<img src="images/image14.png" alt="Plant" class="promo-image">
+
+<div class="promo-content">
+
+<h2 class="promo-title">SUMMER CACTUS & SUCCULENTS</h2>
+
+<p class="promo-text">
+
+We are an online plant shop offering a wide range of cheap and trendy plants.
+
+</p>
+
+<a href="#" class="promo-btn">Find More →</a>
+
+</div>
+
+</div>
+
+<div class="promo-card">
+
+<img src="images/image15.png" alt="Plant stand" class="promo-image">
+
+<div class="promo-content">
+
+<h2 class="promo-title">STYLING TRENDS & MUCH MORE</h2>
+
+<p class="promo-text">
+
+We are an online plant shop offering a wide range of cheap and trendy plants.
+
+</p>
+
+<a href="#" class="promo-btn">Find More →</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= BLOG ================= -->
+
+<section class="blog container">
+
+<h2 class="blog-title">Our Blog Posts</h2>
+
+<p class="blog-subtitle">
+
+We are an online plant shop offering a wide range of cheap and trendy plants.
+
+</p>
+
+<div class="blog-cards">
+
+<div class="card">
+
+<img src="images/01.png">
+
+<p class="date">September 12 | Read in 6 minutes</p>
+
+<h3 class="card-title">Cactus & Succulent Care Tips</h3>
+
+<p class="card-text">
+
+Cacti are succulents that are easy to care for.
+
+</p>
+
+<a href="#" class="card-link">Read More →</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/02.png">
+
+<p class="date">September 13 | Read in 2 minutes</p>
+
+<h3 class="card-title">Top 10 Succulents for Your Home</h3>
+
+<p class="card-text">
+
+Best in hanging baskets. Prefers medium to high light.
+
+</p>
+
+<a href="#" class="card-link">Read More →</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/03.png">
+
+<p class="date">September 15 | Read in 3 minutes</p>
+
+<h3 class="card-title">Cacti & Succulent Care Tips</h3>
+
+<p class="card-text">
+
+Cacti thrive in containers and are easy to grow.
+
+</p>
+
+<a href="#" class="card-link green-link">Read More →</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/04.png">
+
+<p class="date">September 15 | Read in 2 minutes</p>
+
+<h3 class="card-title">Best Houseplants Room By Room</h3>
+
+<p class="card-text">
+
+Houseplants improve air quality and interior design.
+
+</p>
+
+<a href="#" class="card-link">Read More →</a>
+
+</div>
+
+</div>
+
+</section>
+<footer class="footer">
+    <div class="container">
+      <!-- TOP BLOCK -->
+      <div class="footer-top">
+        <article class="feature-card">
+          <div class="feature-card__icon feature-card__icon--care"></div>
+          <h3 class="feature-card__title">Garden Care</h3>
+          <p class="feature-card__text">
+            We are an online plant shop offering a wide range of cheap
+            and trendy plants.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon feature-card__icon--renovation"></div>
+          <h3 class="feature-card__title">Plant Renovation</h3>
+          <p class="feature-card__text">
+            We are an online plant shop offering a wide range of cheap
+            and trendy plants.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon feature-card__icon--watering"></div>
+          <h3 class="feature-card__title">Watering Graden</h3>
+          <p class="feature-card__text">
+            We are an online plant shop offering a wide range of cheap
+            and trendy plants.
+          </p>
+        </article>
+
+        <section class="newsletter">
+          <h3 class="newsletter__title">Would you like to join newsletters?</h3>
+
+          <form class="newsletter-form" action="#">
+            <input
+              class="newsletter-form__input"
+              type="email"
+              placeholder="enter your email address..."
+            />
+            <button class="newsletter-form__button" type="submit">Join</button>
+          </form>
+
+          <p class="newsletter__text">
+            We usually post offers and challenges in newsletter. We're your
+            online houseplant destination. We offer a wide range of
+            houseplants and accessories shipped directly from our
+            (green)house to yours!
+          </p>
+        </section>
+      </div>
+
+      <!-- MIDDLE BLOCK -->
+      <div class="footer-middle">
+        <a class="footer-logo" href="#">
+          <div class="footer-logo__image"></div>
+        </a>
+
+        <div class="footer-contact footer-contact--location">
+          <span>70 West Buckingham Ave. Farmingdale, NY 11735</span>
+        </div>
+
+        <a class="footer-contact footer-contact--email" href="mailto:contact@greenshop.com">
+          <span>contact@greenshop.com</span>
+        </a>
+
+        <a class="footer-contact footer-contact--phone" href="tel:+8801911717490">
+          <span>+88 01911 717 490</span>
+        </a>
+      </div>
+
+      <!-- BOTTOM BLOCK -->
+      <div class="footer-bottom">
+        <div class="footer-column">
+          <h4 class="footer-column__title">My Account</h4>
+          <a href="#" class="footer-column__link">My Account</a>
+          <a href="#" class="footer-column__link">Our stores</a>
+          <a href="#" class="footer-column__link">Contact us</a>
+          <a href="#" class="footer-column__link">Career</a>
+          <a href="#" class="footer-column__link">Specials</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-column__title">Help & Guide</h4>
+          <a href="#" class="footer-column__link">Help Center</a>
+          <a href="#" class="footer-column__link">How to Buy</a>
+          <a href="#" class="footer-column__link">Shipping & Delivery</a>
+          <a href="#" class="footer-column__link">Product Policy</a>
+          <a href="#" class="footer-column__link">How to Return</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-column__title">Categories</h4>
+          <a href="#" class="footer-column__link">House Plants</a>
+          <a href="#" class="footer-column__link">Potter Plants</a>
+          <a href="#" class="footer-column__link">Seeds</a>
+          <a href="#" class="footer-column__link">Small Plants</a>
+          <a href="#" class="footer-column__link">Accessories</a>
+        </div>
+
+        <div class="footer-column footer-column--social">
+          <h4 class="footer-column__title">Social Media</h4>
+
+          <div class="social-list">
+            <a href="#" class="social-list__link social-list__link--facebook" aria-label="Facebook"></a>
+            <a href="#" class="social-list__link social-list__link--instagram" aria-label="Instagram"></a>
+            <a href="#" class="social-list__link social-list__link--twitter" aria-label="Twitter"></a>
+            <a href="#" class="social-list__link social-list__link--linkedin" aria-label="LinkedIn"></a>
+            <a href="#" class="social-list__link social-list__link--youtube" aria-label="YouTube"></a>
+          </div>
+          
+
+          <h5 class="footer-column__subtitle">We accept</h5>
+          <div class="payments"></div>
+        </div>
+      </div>
+
+      <!-- COPYRIGHT -->
+      <div class="footer-copy">
+        <p>© 2021 GreenShop. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
