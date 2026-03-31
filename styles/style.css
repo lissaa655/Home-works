@@ -1,3 +1,969 @@
+/* ===== СКИДАННЯ БАЗОВИХ СТИЛІВ ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #3d3d3d;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===== ЗАГАЛЬНИЙ КОНТЕЙНЕР ===== */
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== HEADER ===== */
+.header {
+  padding-top: 25px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 18px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #46a358;
+}
+
+/* ===== MENU ===== */
+.nav {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.menu-item {
+  position: relative;
+}
+
+/* Це важливо:
+   position: relative у menu-item потрібен,
+   щоб submenu позиціонувалось відносно цього пункту меню */
+.menu-item > a {
+  display: block;
+  padding: 10px 0 25px;
+  font-size: 18px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.menu-item > a:hover {
+  color: #46a358;
+}
+
+.active-link {
+  font-weight: 700;
+  border-bottom: 3px solid #46a358;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn {
+  display: inline-block;
+  padding: 11px 26px;
+  border-radius: 6px;
+  background-color: #46a358;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #3a8f4a;
+}
+
+/* ===== SUBMENU 1 РІВЕНЬ ===== */
+.has-submenu {
+  position: relative;
+}
+
+.level-1 {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 190px;
+  background-color: #edf6ee;
+  display: none;
+  z-index: 100;
+}
+
+/* Показ 1 рівня при наведенні */
+.has-submenu:hover > .level-1 {
+  display: block;
+}
+
+.submenu-item {
+  position: relative;
+}
+
+.submenu-item > a {
+  display: block;
+  padding: 12px 14px;
+  font-size: 18px;
+  line-height: 1.2;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.submenu-item > a:hover {
+  background-color: #46a358;
+  color: #ffffff;
+}
+
+/* ===== SUBMENU 2 РІВЕНЬ ===== */
+.has-second-submenu {
+  position: relative;
+}
+/* ===== LOCAL FONTS ===== */
+@font-face{
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face{
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face{
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #3d3d3d;
+}
+
+a{ text-decoration: none; color: inherit; }
+
+.container{
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== CATALOG LAYOUT (inline-block) ===== */
+.catalog{
+  margin-top: 30px;
+  font-size: 0; /* remove gaps between inline-block elements */
+}
+
+.catalog__sidebar,
+.catalog__content{
+  display: inline-block;
+  vertical-align: top;
+  font-size: 16px; /* restore font */
+}
+
+.catalog__sidebar{ width: 25%; }
+.catalog__content{ width: 75%; padding-left: 30px; }
+
+/* ===== LEFT: CATEGORIES ===== */
+.categories{
+  background: #fbfbfb;
+  padding: 18px;
+}
+
+.categories__title{
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.categories__list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categories__link{
+  display: block;
+  padding: 8px 0;
+}
+
+.categories__link--active{
+  color: #46A358;
+  font-weight: 600;
+}
+
+.sale{ margin-top: 20px; }
+.sale img{ width: 100%; display: block; }
+
+/* ===== TOP LINE ===== */
+.catalog__top{
+  font-size: 0;
+  margin-bottom: 20px;
+}
+
+.tabs, .sort{
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 16px;
+}
+
+.tabs{ width: 65%; }
+.sort{ width: 35%; text-align: right; }
+
+.tabs__link{
+  display: inline-block;
+  margin-right: 22px;
+  padding-bottom: 6px;
+}
+
+.tabs__link--active{
+  color: #46A358;
+  border-bottom: 2px solid #46A358;
+  font-weight: 600;
+}
+
+.sort__select{ padding: 4px 8px; }
+
+/* ===== GRID: CARDS (inline-block) ===== */
+.grid{ font-size: 0; }
+
+.card{
+  display: inline-block;
+  vertical-align: top;
+  width: 31%;
+  margin-right: 3.5%;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.card:nth-child(3n){ margin-right: 0; }
+
+.card__img{
+  background: #fbfbfb;
+  padding: 20px;
+}
+
+.card__img img{
+  width: 100%;
+  display: block;
+}
+
+.card__name{
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.card__price{
+  margin-top: 6px;
+  color: #46A358;
+  font-weight: 700;
+}
+
+/* ===== PAGINATION ===== */
+.pagination{
+  text-align: right;
+  margin-top: 10px;
+}
+
+.page{
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  border: 1px solid #eaeaea;
+  margin-left: 6px;
+  border-radius: 4px;
+}
+
+.page--active{
+  background: #46A358;
+  color: #fff;
+  border-color: #46A358;
+}
+
+
+.level-2 {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  min-width: 210px;
+  background-color: #edf6ee;
+  display: none;
+  z-index: 200;
+}
+
+/* Показ 2 рівня при наведенні */
+.has-second-submenu:hover > .level-2 {
+  display: block;
+}
+
+.level-2 a {
+  display: block;
+  padding: 12px 18px;
+  font-size: 18px;
+  line-height: 1.2;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.level-2 a:hover {
+  background-color: #46a358;
+  color: #ffffff;
+}
+
+/* Стрілка праворуч у Priming */
+.has-second-submenu > a {
+  position: relative;
+  padding-right: 35px;
+}
+
+.has-second-submenu > a::after {
+  content: ">";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding-top: 12px;
+}
+
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 450px;
+  background-color: #f5f5f5;
+  padding: 40px 40px 0 40px;
+}
+
+/* ===== ЛІВА ЧАСТИНА ===== */
+.hero-content {
+  width: 560px;
+  padding-top: 28px;
+}
+
+.hero-label {
+  margin-bottom: 18px;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+
+.hero-title {
+  margin-bottom: 24px;
+  font-size: 68px;
+  line-height: 1;
+  font-weight: 900;
+  color: #3d3d3d;
+}
+
+.hero-title span {
+  color: #46a358;
+}
+
+.hero-text {
+  margin-bottom: 44px;
+  width: 560px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #727272;
+}
+
+.shop-btn {
+  display: inline-block;
+  padding: 16px 28px;
+  border-radius: 6px;
+  background-color: #46a358;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #3a8f4a;
+}
+
+/* ===== ПРАВА ЧАСТИНА З КАРТИНКАМИ ===== */
+.hero-image-box {
+  position: relative;
+  width: 507px;
+  height: 450px;
+}
+
+/* Головна велика рослина */
+.hero-image-big {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 507px;
+  height: 450px;
+  object-fit: contain;
+}
+
+/* Маленька рослина поверх основного зображення */
+.hero-image-small {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  width: 135px;
+  height: auto;
+  object-fit: contain;
+}
+/* ================= PROMO ================= */
+
+.promo{
+display:flex;
+gap:30px;
+padding:60px 0;
+}
+
+.promo-card{
+width:50%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#fbfbfb;
+padding:20px;
+}
+
+.promo-image{
+width:200px;
+}
+
+.promo-content{
+max-width:300px;
+text-align:right;
+}
+
+.promo-title{
+font-size:24px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.promo-text{
+font-size:14px;
+color:#727272;
+margin-bottom:15px;
+}
+
+.promo-btn{
+background:#46a358;
+color:white;
+padding:10px 20px;
+border-radius:6px;
+text-decoration:none;
+}
+
+/* ================= BLOG ================= */
+
+.blog{
+text-align:center;
+padding-bottom:80px;
+}
+
+.blog-title{
+font-size:30px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.blog-subtitle{
+color:#727272;
+margin-bottom:40px;
+}
+
+.blog-cards{
+display:flex;
+gap:30px;
+}
+
+.card{
+background:#fbfbfb;
+width:25%;
+text-align:left;
+padding-bottom:15px;
+}
+
+.card img{
+width:100%;
+}
+
+.date{
+color:#46a358;
+font-size:14px;
+margin:10px;
+}
+
+.card-title{
+font-size:18px;
+margin:10px;
+}
+
+.card-text{
+font-size:14px;
+color:#727272;
+margin:10px;
+}
+
+.card-link{
+margin:10px;
+display:inline-block;
+color:#3d3d3d;
+text-decoration:none;
+}
+
+.green-link{
+color:#46a358;
+}
+
+.footer {
+  padding-top: 30px;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   TOP BLOCK
+========================= */
+.footer-top {
+  display: flex;
+  align-items: flex-start;
+  background-color: #fbfbfb;
+  padding: 24px 25px 24px;
+}
+
+.feature-card {
+  width: 245px;
+  padding: 0 27px 0 0;
+  margin-right: 27px;
+  position: relative;
+}
+
+.feature-card::after {
+  content: "";
+  position: absolute;
+  top: 18px;
+  right: 0;
+  width: 1px;
+  height: 187px;
+  background-color: #e2e2e2;
+}
+
+.feature-card__icon {
+  width: 83px;
+  height: 83px;
+  margin-bottom: 15px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.feature-card__icon--care {
+  background-image: url("../images/card_garden_care.png");
+}
+
+.feature-card__icon--renovation {
+  background-image: url("../images/card-plant-renovation.png");
+}
+
+.feature-card__icon--watering {
+  background-image: url("../images/card_watering.png");
+}
+
+.feature-card__title {
+  margin-bottom: 10px;
+  font-size: 17px;
+  line-height: 16px;
+  font-weight: 700;
+  color: #3d3d3d;
+}
+
+.feature-card__text {
+  font-size: 14px;
+  line-height: 22px;
+  color: #727272;
+}
+
+.newsletter {
+  width: 354px;
+  padding-left: 5px;
+}
+
+.newsletter__title {
+  margin-bottom: 18px;
+  font-size: 18px;
+  line-height: 16px;
+  font-weight: 700;
+  color: #3d3d3d;
+}
+
+.newsletter-form {
+  display: flex;
+  margin-bottom: 18px;
+}
+
+.newsletter-form__input {
+  width: 269px;
+  height: 40px;
+  padding: 0 15px;
+  border: 1px solid #eaeaea;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  font-size: 14px;
+  color: #acacac;
+  background-color: #ffffff;
+}
+
+.newsletter-form__input::placeholder {
+  color: #acacac;
+}
+
+.newsletter-form__button {
+  width: 85px;
+  height: 40px;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  background-color: #46a358;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.newsletter__text {
+  font-size: 13px;
+  line-height: 22px;
+  color: #727272;
+}
+
+/* =========================
+   MIDDLE BLOCK
+========================= */
+.footer-middle {
+  display: flex;
+  align-items: center;
+  min-height: 88px;
+  padding: 0 23px;
+  background: linear-gradient(90deg, #edf6ef 0%, #52c368 100%);
+}
+
+.footer-logo {
+  width: 210px;
+  flex-shrink: 0;
+}
+
+.footer-logo__image {
+  width: 150px;
+  height: 34px;
+  background-image: url("../images/logo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left center;
+}
+
+.footer-contact {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  line-height: 22px;
+  color: #3d3d3d;
+}
+
+.footer-contact::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  margin-right: 9px;
+  flex-shrink: 0;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.footer-contact--location {
+  width: 390px;
+  margin-right: 30px;
+}
+
+.footer-contact--location::before {
+  background-image: url("../images/location.png");
+}
+
+.footer-contact--email {
+  width: 290px;
+  margin-right: 30px;
+}
+
+.footer-contact--email::before {
+  background-image: url("../images/icon_email.png");
+}
+
+.footer-contact--phone {
+  width: 195px;
+}
+
+.footer-contact--phone::before {
+  background-image: url("../images/icon_phone.png");
+}
+
+/* =========================
+   BOTTOM BLOCK
+========================= */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 33px 25px 29px;
+  background-color: #fbfbfb;
+}
+
+.footer-column {
+  width: 200px;
+}
+
+.footer-column--social {
+  width: 224px;
+}
+
+.footer-column__title {
+  margin-bottom: 18px;
+  font-size: 18px;
+  line-height: 16px;
+  font-weight: 700;
+  color: #3d3d3d;
+}
+
+.footer-column__link {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+  line-height: 22px;
+  color: #727272;
+}
+
+.footer-column__subtitle {
+  margin-bottom: 13px;
+  font-size: 18px;
+  line-height: 16px;
+  font-weight: 700;
+  color: #3d3d3d;
+}
+
+/* =========================
+   SOCIAL
+========================= */
+.social-list {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 33px;
+}
+
+.social-list__link {
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(70, 163, 88, 0.2);
+  border-radius: 4px;
+  background-image: url("../images/social_icons.png");
+  background-repeat: no-repeat;
+}
+
+.social-list__link--facebook {
+  background-position: 0 0;
+}
+
+.social-list__link--instagram {
+  background-position: -30px 0;
+}
+
+.social-list__link--twitter {
+  background-position: -60px 0;
+}
+
+.social-list__link--linkedin {
+  background-position: -90px 0;
+}
+
+.social-list__link--youtube {
+  background-position: -120px 0;
+}
+/* =========================
+   PAYMENTS
+========================= */
+.payments {
+  width: 224px;
+  height: 26px;
+  background-image: url("../images/payments.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left center;
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+.footer-copy {
+  text-align: center;
+  padding: 8px 0 22px;
+  background-color: #fbfbfb;
+  border-top: 1px solid #e5e5e5;
+}
+
+.footer-copy p {
+  font-size: 14px;
+  line-height: 30px;
+  color: #3d3d3d;
+}
+
+
+/* ===== AUTH PAGE ===== */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f5;
+}
+
+/* BOX */
+.auth-box {
+  width: 500px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+/* TABS */
+.auth-tabs {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.auth-tabs a {
+  color: #3d3d3d;
+}
+
+.auth-tabs .active {
+  color: #46a358;
+  font-weight: 700;
+}
+
+/* TEXT */
+.auth-text {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #727272;
+}
+
+/* FORM */
+.auth-form input {
+  width: 100%;
+  height: 45px;
+  margin-bottom: 15px;
+  padding: 0 15px;
+  border: 1px solid #eaeaea;
+  border-radius: 6px;
+}
+
+/* PASSWORD */
+.password-box {
+  position: relative;
+}
+
+.eye {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+}
+
+/* BUTTON */
+.auth-btn {
+  width: 100%;
+  height: 45px;
+  background: #46a358;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* DIVIDER */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  color: #727272;
+}
+
+/* SOCIAL */
+.social-btn {
+  width: 100%;
+  height: 45px;
+  margin-bottom: 10px;
+  border: 1px solid #eaeaea;
+  background: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social-btn img {
+  width: 20px;
+}
+
+
 /* ===== CHECKBOX PAGE ===== */
 .checkbox-page {
   min-height: 100vh;
